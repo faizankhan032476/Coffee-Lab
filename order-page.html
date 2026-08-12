@@ -1,0 +1,425 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Order Now | Coffee Shop</title>
+
+    <!-- Font Awesome -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    >
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="order-page.css">
+</head>
+
+<body style="padding: 0px; margin: 0;"> 
+
+    <main class="order-page">
+
+        <!-- Decorative Coffee Elements -->
+        <div class="decor decor-1">
+            <i class="fa-solid fa-mug-hot"></i>
+        </div>
+
+        <div class="decor decor-2">
+            <i class="fa-solid fa-cookie-bite"></i>
+        </div>
+
+        <!-- Order Card -->
+        <form class="order-card">
+
+            <!-- Header -->
+            <div class="order-header">
+
+                <div class="bag-icon">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                </div>
+
+                <span class="eyebrow">
+                    <i class="fa-solid fa-coffee"></i>
+                    FRESH FROM OUR CAFE
+                </span>
+
+                <h1>
+                    Order <span>Now.</span>
+                </h1>
+
+                <p>
+                    Fill in your details below and let us prepare
+                    something special for you.
+                </p>
+
+            </div>
+
+
+            <!-- Form Content -->
+            <div class="form-content">
+
+                <!-- Customer Information -->
+                <div class="section-heading">
+                    <div class="section-icon">
+                        <i class="fa-solid fa-user"></i>
+                    </div>
+
+                    <div>
+                        <h2>Customer Information</h2>
+                        <span>Tell us where we should reach you</span>
+                    </div>
+                </div>
+
+
+                <!-- Row 1 -->
+                <div class="form-row">
+
+                    <div class="field">
+
+                        <label for="full-name">
+                            Full Name
+                        </label>
+
+                        <div class="input-box">
+
+                            <i class="fa-regular fa-user"></i>
+
+                            <input
+                                type="text"
+                                id="full-name"
+                                name="full-name"
+                                placeholder="Enter your full name"
+                                required
+                            >
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="field">
+
+                        <label for="number">
+                            Phone Number
+                        </label>
+
+                        <div class="input-box">
+
+                            <i class="fa-solid fa-phone"></i>
+
+                            <input
+                                type="tel"
+                                id="number"
+                                name="number"
+                                placeholder="Enter your phone number"
+                                required
+                            >
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Row 2 -->
+                <div class="form-row">
+
+                    <div class="field">
+
+                        <label for="email">
+                            Email Address
+                            <span>(Optional)</span>
+                        </label>
+
+                        <div class="input-box">
+
+                            <i class="fa-regular fa-envelope"></i>
+
+                            <input
+                                type="email"
+                                id="email"
+                                name="email"
+                                placeholder="Enter your email address"
+                            >
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="field">
+
+                        <label for="address">
+                            Delivery Address
+                        </label>
+
+                        <div class="input-box textarea-box">
+
+                            <i class="fa-solid fa-location-dot"></i>
+
+                            <textarea
+                                id="address"
+                                name="address"
+                                placeholder="Enter your complete delivery address"
+                                required
+                            ></textarea>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Row 3 -->
+                <div class="form-row three-columns">
+
+                    <div class="field">
+
+                        <label for="city">
+                            City
+                        </label>
+
+                        <div class="input-box select-box">
+
+                            <i class="fa-solid fa-city"></i>
+
+                            <select id="city" name="city">
+                                <option value="Karachi">Karachi</option>
+                                <option value="Lahore">Lahore</option>
+                                <option value="Islamabad">Islamabad</option>
+                                <option value="Rawalpindi">Rawalpindi</option>
+                                <option value="Multan">Multan</option>
+                            </select>
+
+                            <i class="fa-solid fa-chevron-down arrow"></i>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="field">
+
+                        <label for="state">
+                            Province
+                        </label>
+
+                        <div class="input-box select-box">
+
+                            <i class="fa-solid fa-map"></i>
+
+                            <select id="state" name="state">
+                                <option value="Sindh">Sindh</option>
+                                <option value="Punjab">Punjab</option>
+                                <option value="KPK">Khyber Pakhtunkhwa</option>
+                                <option value="Balochistan">Balochistan</option>
+                            </select>
+
+                            <i class="fa-solid fa-chevron-down arrow"></i>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="field">
+
+                        <label for="pincode">
+                            Postal Code
+                        </label>
+
+                        <div class="input-box">
+
+                            <i class="fa-solid fa-hashtag"></i>
+
+                            <input
+                                type="text"
+                                id="pincode"
+                                name="pincode"
+                                placeholder="74000"
+                            >
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Order Details -->
+                <div class="section-heading order-heading">
+
+                    <div class="section-icon">
+                        <i class="fa-solid fa-mug-hot"></i>
+                    </div>
+
+                    <div>
+                        <h2>Your Order</h2>
+                        <span>Choose your favourite from our menu</span>
+                    </div>
+
+                </div>
+
+
+                <!-- Product + Quantity -->
+                <div class="form-row">
+
+                    <div class="field">
+
+                        <label for="product">
+                            Product / Service
+                        </label>
+
+                        <div class="input-box select-box">
+
+                            <i class="fa-solid fa-mug-hot"></i>
+
+                            <select
+                                id="product"
+                                name="product"
+                                required
+                            >
+                                <option value="" disabled selected>
+                                    Select your favourite
+                                </option>
+
+                                <option value="Espresso">
+                                    Espresso
+                                </option>
+
+                                <option value="Cappuccino">
+                                    Cappuccino
+                                </option>
+
+                                <option value="Latte">
+                                    Latte
+                                </option>
+
+                                <option value="Iced Latte">
+                                    Iced Latte
+                                </option>
+
+                                <option value="Frappe">
+                                    Frappé
+                                </option>
+
+                                <option value="Croissant">
+                                    Croissant
+                                </option>
+
+                                <option value="Chocolate Brownie">
+                                    Chocolate Brownie
+                                </option>
+
+                                <option value="Blueberry Muffin">
+                                    Blueberry Muffin
+                                </option>
+
+                            </select>
+
+                            <i class="fa-solid fa-chevron-down arrow"></i>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="field quantity-field">
+
+                        <label for="quantity">
+                            Quantity
+                        </label>
+
+                        <div class="input-box">
+
+                            <i class="fa-solid fa-layer-group"></i>
+
+                            <input
+                                type="number"
+                                id="quantity"
+                                name="quantity"
+                                min="1"
+                                value="1"
+                                placeholder="1"
+                                required
+                            >
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Notes -->
+                <div class="field notes-field">
+
+                    <label for="order-notes">
+                        Order Notes
+                        <span>(Optional)</span>
+                    </label>
+
+                    <div class="input-box textarea-box notes-box">
+
+                        <i class="fa-regular fa-note-sticky"></i>
+
+                        <textarea
+                            id="order-notes"
+                            name="order-notes"
+                            placeholder="Any special instructions for your order?"
+                        ></textarea>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Submit -->
+                <div class="submit-area">
+
+                    <button type="submit" class="order-btn">
+
+                        <span>
+                            <i class="fa-solid fa-cart-shopping"></i>
+                            Place My Order
+                        </span>
+
+                        <i class="fa-solid fa-arrow-right arrow-icon"></i>
+
+                    </button>
+
+                </div>
+
+
+                <!-- Security -->
+                <div class="secure-message">
+
+                    <div class="secure-icon">
+                        <i class="fa-solid fa-shield-halved"></i>
+                    </div>
+
+                    <div>
+                        <strong>Safe & Secure</strong>
+
+                        <p>
+                            Your personal information is protected
+                            and kept private.
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </form>
+
+    </main>
+
+</body>
+</html>
+```
